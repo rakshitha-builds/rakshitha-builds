@@ -84,6 +84,14 @@ Natural-language reports turn plain English into safe SQL using local embeddings
 </tr>
 </table>
 
+#### More Projects
+| Project | Stack |
+|---|---|
+| [Realtime Collab Workspace](https://github.com/rakshitha-builds/realtime-collab-workspace) | Next.js, TypeScript, Yjs, Tiptap, WebSockets, PostgreSQL, Prisma, Redis |
+| [Learning Management System](https://github.com/rakshitha-builds/learning-management-system) | JavaScript |
+| [Shopping App](https://github.com/rakshitha-builds/shopping-app) | Flutter, Provider |
+| [Expense Tracker](https://github.com/rakshitha-builds/expense_tracker) | Flutter, Dart |
+
 ---
 
 ### 06 · Achievements
@@ -93,11 +101,16 @@ Natural-language reports turn plain English into safe SQL using local embeddings
 
 ### 07 · GitHub Activity
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rakshitha-builds&show_icons=true&theme=tokyonight" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rakshitha-builds&show_icons=true&theme=tokyonight&count_private=true" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshitha-builds&layout=compact&theme=tokyonight" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rakshitha-builds&theme=tokyonight" />
+</p>
+
+#### Contribution Graph
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rakshitha-builds&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 ---

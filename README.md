@@ -115,10 +115,7 @@ Natural-language reports turn plain English into safe SQL using local embeddings
 
 
 
-#### Contribution Calendar
-<p align="center">
-  <img width="100%" src="https://ghchart.rshah.org/2ea44f/rakshitha-builds" />
-</p>
+
 
 ---
 

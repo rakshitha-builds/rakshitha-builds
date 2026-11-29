@@ -1,13 +1,13 @@
-<h1 align="center">Rakshitha R</h1>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=140&section=header&text=Rakshitha%20R&fontSize=40&fontColor=ffffff&desc=Full-Stack%20Developer%20%C2%B7%20React%20%C2%B7%20Node.js%20%C2%B7%20Flutter&descSize=14" />
+
 <p align="center">
-  <b>Full-Stack Developer · React · Node.js · Flutter</b><br/>
   Mysuru, Karnataka, India · MCA Graduate 2026
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Open%20to%20Work-2ea44f?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Full--Stack-Developer-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Mysuru%2C%20India-555?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to-SDE%20Roles-2ea44f?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Open%20to%20Relocate-Bengaluru%20%7C%20Chennai-0A66C2?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/MCA-2nd%20Highest%20Cumulative%20Scorer-F59E0B?style=for-the-badge" />
 </p>
 
 ---
@@ -21,8 +21,9 @@
 Name     : Rakshitha R
 Degree   : MCA, St. Philomena's College
 Location : Mysuru, Karnataka, India
-Focus    : Full-Stack Web + Flutter
-Status   : Actively looking for roles
+Relocate : Open to Bengaluru, Chennai
+Focus    : Full-Stack Development (React, Node.js, PostgreSQL)
+Status   : Open to SDE roles
 Year     : 2026 Graduate
 </pre>
 
@@ -85,7 +86,12 @@ Natural-language reports turn plain English into safe SQL using local embeddings
 
 ---
 
-### 06 · GitHub Activity
+### 06 · Achievements
+- 🏆 **Second-Highest Cumulative Scorer in MCA** · St. Philomena's College, Mysuru
+
+---
+
+### 07 · GitHub Activity
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=rakshitha-builds&show_icons=true&theme=tokyonight" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshitha-builds&layout=compact&theme=tokyonight" />
@@ -96,11 +102,11 @@ Natural-language reports turn plain English into safe SQL using local embeddings
 
 ---
 
-### 07 · Connect
+### 08 · Connect
 <p align="center">
   <a href="https://rakshitha-r.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-rakshitha--r.vercel.app-black?style=for-the-badge" /></a>
   <a href="https://www.linkedin.com/in/rakshithar1/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" /></a>
   <a href="mailto:rakshitharrakshitha91@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
 </p>
 
-<p align="center"><sub>Rakshitha R · Mysuru, India · Open to Work · 2026</sub></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=120&section=footer&text=Open%20to%20SDE%20Roles%20%C2%B7%20Bengaluru%20%C2%B7%20Chennai&fontSize=16&fontColor=ffffff" />

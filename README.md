@@ -108,9 +108,9 @@ Natural-language reports turn plain English into safe SQL using local embeddings
   <img src="https://streak-stats.demolab.com/?user=rakshitha-builds&theme=tokyonight" />
 </p>
 
-#### Contribution Graph
+#### Contribution Calendar
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rakshitha-builds&theme=tokyo-night&hide_border=true&area=true" />
+  <img width="100%" src="https://ghchart.rshah.org/2ea44f/rakshitha-builds" />
 </p>
 
 ---

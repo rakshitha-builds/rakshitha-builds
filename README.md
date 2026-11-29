@@ -101,11 +101,21 @@ Natural-language reports turn plain English into safe SQL using local embeddings
 
 ### 07 · GitHub Activity
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rakshitha-builds&show_icons=true&theme=tokyonight&count_private=true" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=rakshitha-builds&show_icons=true&theme=tokyonight&count_private=true&show=reviews,prs_merged,prs_merged_percentage" />
   <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rakshitha-builds&layout=compact&theme=tokyonight" />
 </p>
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=rakshitha-builds&theme=tokyonight" />
+</p>
+
+#### Commits · Pull Requests · Issues · Reviews
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rakshitha-builds&theme=tokyonight" />
+</p>
+
+#### Contribution Graph
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=rakshitha-builds&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 
 #### Contribution Calendar
